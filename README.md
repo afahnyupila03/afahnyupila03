@@ -1,65 +1,92 @@
-## Hi there 👋
+## Hi 👋
+### Afahnyu Pila — Full-Stack Engineer (Backend-leaning)
 
-🔥 Afahnyu Pila — Software Engineer
+I build production-oriented systems, not demo apps.  
+My focus is on backend-heavy, domain-driven products in healthcare, insurance, and platforms that require clear business logic, role-based access, and data integrity.
 
-Turning ideas into production-ready products.
-I build real systems that solve real problems — from healthcare to transparent insurance — using modern JavaScript, TypeScript, and scalable backend architectures.
+I work primarily with JavaScript and TypeScript, building systems that are meant to ship, scale, and be maintained — not just look good in screenshots.
 
-I’m focused on creating products that actually ship, not stack-flexing for clout. If you’re building something meaningful and need a serious partner, I’m open to collaborating.
+If you’re building something meaningful and need someone who can own features end-to-end, I’m open to collaborating.
 
-🚀 Current Focus
+---
 
-1. Transparent Insurance System
+## 🚀 Current Focus
 
-A large-scale system aiming to modernize how vehicle insurance is calculated and verified in Cameroon.
-(Private repo — building the core engine and policy logic first)
+### Transparent Insurance System (InsurSmart) — *In Progress*
+A backend-driven platform designed to make vehicle insurance pricing transparent in Cameroon.
 
-2. UBELEC
+- Building the core policy engine and eligibility logic first  
+- Premium calculations based on vehicle category, energy type, region, and government tax rules  
+- Designed to function as a digital insurance agent, enabling remote applications and verification  
+- Private repository (core logic under active development)
 
-A university election platform featuring authentication, role-based dashboards, candidate management, and vote tracking.
+---
 
-3. Hospital Appointment App
+## 🧠 Selected Projects
 
-A complete scheduling and appointment system for hospitals with role-specific dashboards (Admin, Doctor, Patient) and real-time notifications.
+### 🗳️ UBELEC — University Election Platform
+A full election management system featuring:
+- Authentication and role-based dashboards  
+- Candidate management and vote tracking  
+- Admin tools for managing campaigns and election data  
 
-🛠️ Tech Stack I Use Daily
+Built with a focus on data consistency and access control.
 
-Languages: JavaScript, TypeScript
-Frontend: React, Next.js, React Native, Vue.js, Quasar
-Backend: Node.js, Express
-Databases: PostgreSQL, MongoDB, MySQL
-Cloud & Tools: Firebase, Supabase, Git, Linux
+---
 
-📌 Highlighted Projects
+### 🏥 Hospital Appointment App
+A full-stack hospital scheduling system with role-specific workflows:
 
-🔧 UBELEC
+- **Admin:** manage doctors, schedules, and accounts  
+- **Doctor:** respond to appointment requests and update statuses  
+- **Patient:** browse doctors, request appointments, and track updates  
 
-Full election management system with dashboards, roles, vote tracking, and admin tools.
+Designed around real-world healthcare workflows.
 
-🏥 Hospital Appointment App
+---
 
-A full-stack app for hospital appointment scheduling with role-based permissions, notifications, and charts.
+### 🔐 Transparent Insurance System (InsurSmart)
+A system focused on demystifying insurance premiums by exposing:
+- Pricing rules  
+- Eligibility constraints  
+- Government-imposed taxes  
 
-🔐 Transparent Insurance System
+Built to reduce fraud and increase trust through clear, explainable logic.
 
-A developing system to calculate insurance premiums transparently, based on real parameters: vehicle category, energy type, region, and government tax structures.
+---
 
-🤝 Looking to Collaborate On
+## 🛠️ Tech Stack
 
-Scalable backend systems
+**Languages**  
+- JavaScript, TypeScript  
 
-Real products solving African market problems
+**Frontend**  
+- React, Next.js, React Native  
+- Vue.js, Quasar Framework  
 
-Open-source JavaScript/TypeScript projects
+**Backend**  
+- Node.js, Express  
+- REST APIs, Authentication, Role-Based Access Control  
 
-Mobile apps with React Native
+**Databases**  
+- PostgreSQL, MongoDB, MySQL  
 
-Expanding the Transparent Insurance System
+**Tools & Platforms**  
+- Git, Firebase, Supabase  
 
+---
 
-If you’re building something serious and want a partner who actually ships, reach out.
+## 🤝 Open to Collaborating On
+- Backend-heavy systems with real business rules  
+- Products solving African market problems  
+- JavaScript / TypeScript open-source projects  
+- React Native mobile applications  
+- Expanding the Transparent Insurance System
 
-📬 Contact
+I care about clarity, ownership, and shipping — not buzzwords.
 
-Email: fulopila9@gmail.com
-Name: Afahnyu Pila
+---
+
+## 📬 Contact
+**Name:** Afahnyu Pila  
+**Email:** fulopila9@gmail.com
