@@ -4,7 +4,7 @@
 I build production-oriented systems, not demo apps.  
 My focus is on backend-heavy, domain-driven products in healthcare, insurance, and platforms that require clear business logic, role-based access, and data integrity.
 
-I work primarily with JavaScript and TypeScript, building systems that are meant to ship, scale, and be maintained — not just look good in screenshots.
+I work primarily with JavaScript and TypeScript, building systems that are meant to ship, scale, and be maintained - not just look good in screenshots.
 
 If you’re building something meaningful and need someone who can own features end-to-end, I’m open to collaborating.
 
@@ -13,12 +13,20 @@ If you’re building something meaningful and need someone who can own features 
 ## 🚀 Current Focus
 
 ### Transparent Insurance System (InsurSmart) — *In Progress*
-A backend-driven platform designed to make vehicle insurance pricing transparent in Cameroon.
 
-- Building the core policy engine and eligibility logic first  
-- Premium calculations based on vehicle category, energy type, region, and government tax rules  
-- Designed to function as a digital insurance agent, enabling remote applications and verification  
 - Private repository (core logic under active development)
+
+**Backend Progress:**
+
+- Building the core quotation engine and eligibility logic first  
+- Quotation calculations based on vehicle category, energy type, region, and government tax rules  
+- Designed to function as a digital insurance agent, enabling remote applications and verification  
+
+**Frontend Progress:**
+- React Native CLI mobile app (TypeScript)
+- Data layer built on React Query (TanStack Query), with mutation cache invalidation tuned for smoother UX
+- Zustand for state management, including a language-switching store wired into `react-i18next` for localization
+- Native splash screen integration via RNBootsplash
 
 ---
 
@@ -88,5 +96,6 @@ I care about clarity, ownership, and shipping — not buzzwords.
 ---
 
 ## 📬 Contact
-**Name:** Afahnyu Pila  
-**Email:** fulopila9@gmail.com
+- **Name:** Afahnyu Pila  
+- **Email:** fulopila9@gmail.com | afahnyupila@yahoo.com
+- **Phone:** +237 6 82 70 05 49 | +237 6 59 43 82 05
